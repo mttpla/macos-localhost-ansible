@@ -1,6 +1,7 @@
 tap "anomalyco/tap"
 tap "aovestdipaperino/tap", trusted: true
 tap "cargo-lambda/tap", trusted: true
+tap "dynatrace-oss/tap", trusted: true
 tap "esolitos/ipa"
 tap "messense/macos-cross-toolchains"
 tap "mongodb/brew"
@@ -153,6 +154,8 @@ cask "claude-code"
 cask "codex"
 # Brings the power of Copilot coding agent directly to your terminal
 cask "copilot-cli"
+# kubectl-inspired CLI for Dynatrace
+cask "dynatrace-oss/tap/dtctl", trusted: true
 cask "kindle"
 # JDK from the Eclipse Foundation (Adoptium)
 cask "temurin"
