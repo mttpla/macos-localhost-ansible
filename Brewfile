@@ -48,6 +48,8 @@ brew "gitlab-runner"
 brew "go"
 # Run and Test HTTP Requests with plain text and curl
 brew "hurl"
+# CLI for managing Apache Kafka
+brew "kafkactl"
 # Generic command-line non-JVM Apache Kafka producer and consumer
 brew "kcat"
 # Tool that can switch between kubectl contexts easily and create aliases
