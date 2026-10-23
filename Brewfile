@@ -114,6 +114,8 @@ brew "python-setuptools"
 brew "ripgrep"
 # Utility that provides fast incremental file transfer
 brew "rsync"
+# Login and retrieve AWS temporary credentials using a SAML IDP
+brew "saml2aws"
 # Easily detect and prevent bugs and anti-patterns in your codebase
 brew "semgrep"
 # Launcher to analyze a project with SonarQube
